@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Fall Final — Escape Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>❄️ North Pole Cyber Defense</h1>
+      <p class="subtitle">PLTW Cybersecurity Fall Final Exam — Room 1: The Web Lobby</p>
+    </header>
+
+    <section class="card">
+      <h2>🚨 Mission Briefing</h2>
+      <p>
+        The North Pole Workshop's security server has been locked down after a suspicious holiday email
+        hit the elves' inbox. Before your team can access your assigned <strong>Windows VM</strong>,
+        you must triage the inbox below and decode the emergency access clue.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>📧 Challenge 1A: Phishing Triage</h2>
+      <p>Review these three emails sent to the Workshop staff. Identify the <strong>malicious phishing email</strong> and note the hidden keyword inside it.</p>
+
+      <div class="email-box">
+        <strong>Email 1:</strong><br>
+        <em>From:</em> it-support@northpole-workshop.org<br>
+        <em>Subject:</em> Scheduled Maintenance Tonight<br>
+        <p>Hi Team, please save your work by 8:00 PM for routine sleigh-tracking server updates. No action is required from you.</p>
+      </div>
+
+      <div class="email-box suspicious">
+        <strong>Email 2:</strong><br>
+        <em>From:</em> hr-bonus@n0rthp0le-gifts.ru<br>
+        <em>Subject:</em> URGENT: Claim Your Holiday Bonus Now!!<br>
+        <p>You have 15 minutes to verify your workshop password or your bonus will be canceled! Click here: <code>http://bit.ly/claim-gift-now</code>. Reference code: <strong>KWTXY</strong> (Caesar shift +5)</p>
+      </div>
+
+      <div class="email-box">
+        <strong>Email 3:</strong><br>
+        <em>From:</em> mrs.claus@northpole-workshop.org<br>
+        <em>Subject:</em> Breakroom Cookies<br>
+        <p>Fresh gingerbread cookies are on the counter in the main lounge. First come, first served!</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🔐 Challenge 1B: Decode the Lobby Key</h2>
+      <p>Decode the reference code from the phishing email (Caesar shift backward by 5 letters: e.g., <code>F → A</code>) to unlock <strong>Page 2</strong> and get your VM briefing.</p>
+
+      <div class="input-group">
+        <input type="text" id="lobbyKey" placeholder="Enter decoded 5-letter key..." autocomplete="off">
+        <button onclick="checkLobbyKey()">Unlock Page 2</button>
+      </div>
+      <p id="errorMsg" class="error"></p>
+    </section>
+  </div>
+
+  <script>
+    function checkLobbyKey() {
+      const input = document.getElementById('lobbyKey').value.trim().toUpperCase();
+      const errorMsg = document.getElementById('errorMsg');
+      if (input === 'FROST') {
+        window.location.href = 'page2.html';
+      } else {
+        errorMsg.textContent = 'Incorrect key. Shift each letter in KWTXY back by 5 places in the alphabet!';
+      }
+    }
+  </script>
+</body>
+</html>
