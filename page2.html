@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VM Mission Dashboard — Escape Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🖥️ Workshop Terminal Access Granted</h1>
+      <p class="subtitle">Record each key you discover — you'll need all 4 for the final check-off.</p>
+    </header>
+
+    <section class="card">
+      <h2>🔑 Room 1 Key Collected</h2>
+      <p>Great job catching the phishing attempt! Your <strong>Room 1 Key</strong> is: <code>FROST</code></p>
+      <p>Log in to your team's assigned <strong>Windows Virtual Machine</strong> using the slip provided by your instructor.</p>
+    </section>
+
+    <section class="card">
+      <h2>📁 Room 2: The Locked Workshop (Files & Networking)</h2>
+      <ul>
+        <li><strong>2A (Hidden File):</strong> Open the <code>Sleigh_Logistics</code> folder on the Desktop. Enable <em>Hidden items</em> in File Explorer to find <code>network_note.txt</code>.</li>
+        <li><strong>2B (Networking Tools):</strong> Follow the instructions inside <code>network_note.txt</code> using built-in Windows tools (<code>ipconfig</code>, <code>ping</code>, or <code>tracert</code>) to find the <strong>Room 2 Key (IP Address)</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>👤 Room 3: Access Control (User Accounts)</h2>
+      <p>Compare the Workshop's <strong>Authorized Staff List</strong> below against the local accounts on your VM:</p>
+      <ul>
+        <li><code>sleigh_admin</code> — Authorized Administrator</li>
+        <li><code>elf_intern</code> — Standard User</li>
+      </ul>
+      <p>Open Local Users and Groups (<code>lusrmgr.msc</code>) or Settings → Accounts to find the <strong>unauthorized account</strong> added to the Administrators group. Check the locked file <code>vault_code.txt</code> Properties → Security tab to confirm who has access. That username is your <strong>Room 3 Key</strong>.</p>
+    </section>
+
+    <section class="card">
+      <h2>🛡️ Room 4: System Hardening (Firewall & Startup)</h2>
+      <ul>
+        <li><strong>4A (Firewall):</strong> Open <em>Windows Defender Firewall with Advanced Security</em> → <strong>Inbound Rules</strong>. Find the suspicious winter-themed rule and record the <strong>Port Number</strong> it allows (your <strong>Room 4 Key</strong>).</li>
+        <li><strong>4B (Startup):</strong> Check <em>Task Manager → Startup apps</em> for any suspicious entry and verify where it points.</li>
+      </ul>
+    </section>
+
+    <section class="card highlight">
+      <h2>🏁 Room 5: Final Escape Check-Off</h2>
+      <p>Once your team has all 4 keys (Room 1, Room 2, Room 3, and Room 4), submit them on the Google Form below to officially escape and lock in your finish time!</p>
+      <a href="YOUR_GOOGLE_FORM_URL_HERE" target="_blank" class="btn-primary">Open Final Escape Google Form</a>
+    </section>
+  </div>
+</body>
+</html>
