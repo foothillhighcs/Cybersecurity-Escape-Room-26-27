@@ -1,0 +1,97 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0b192c, #1e3a5f);
+  color: #f0f6fc;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin-bottom: 6px;
+  color: #79c0ff;
+}
+
+.subtitle {
+  color: #c9d1d9;
+  font-size: 1rem;
+}
+
+.card {
+  background: rgba(22, 27, 34, 0.9);
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.card.highlight {
+  border-color: #2ea043;
+  text-align: center;
+}
+
+.email-box {
+  background: #0d1117;
+  border-left: 4px solid #58a6ff;
+  padding: 12px 15px;
+  margin: 12px 0;
+  border-radius: 4px;
+}
+
+.email-box.suspicious {
+  border-left-color: #f85149;
+}
+
+code {
+  background: #21262d;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #79c0ff;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+button, .btn-primary {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #238636;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover, .btn-primary:hover {
+  background: #2ea043;
+}
+
+.error {
+  color: #f85149;
+  margin-top: 10px;
+  font-weight: bold;
+}
