@@ -115,7 +115,7 @@
     <section class="card">
       <h2>🔐 Challenge 1B: Decode the Lobby Key</h2>
       <p>
-        Once you identify the phishing email, decode its reference code (Caesar shift backward by 5 letters: e.g., <code>F → A</code>)
+        Once you identify the phishing email, decode its reference code (Simple Cypher)
         to unlock <strong>Page 2</strong> and get your VM briefing.
       </p>
 
@@ -162,7 +162,7 @@
           }
         }, 1000);
       } else {
-        errorMsg.textContent = `Incorrect key (${3 - wrongAttempts} attempts left before cooldown). Shift backward by 5 letters!`;
+        errorMsg.textContent = `Incorrect key (${3 - wrongAttempts} attempts left before cooldown). CAESAR!`;
       }
     }
   </script>
