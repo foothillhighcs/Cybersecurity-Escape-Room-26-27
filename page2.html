@@ -24,6 +24,7 @@
       <ul>
         <li><strong>2A (Hidden File):</strong> Open the <code>Sleigh_Logistics</code> folder on the Desktop. Enable <em>Hidden items</em> in File Explorer to find <code>network_note.txt</code>.</li>
         <li><strong>2B (Networking Tools):</strong> Follow the instructions inside <code>network_note.txt</code> using built-in Windows tools (<code>ipconfig</code>, <code>ping</code>, or <code>tracert</code>) to find the <strong>Room 2 Key (IP Address)</strong>.</li>
+        <li><strong>2C (Active Ports — <code>netstat</code>):</strong> Open Command Prompt and run <code>netstat -ano</code> to check which ports are currently <code>LISTENING</code> on the local loopback address (<code>127.0.0.1</code>). Look for the custom Workshop telemetry port in the <strong>8000s</strong> — that port number is your <strong>Bonus CLI Key</strong>.</li>
       </ul>
     </section>
 
